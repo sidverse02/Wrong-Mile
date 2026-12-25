@@ -1,0 +1,84 @@
+WRONG MILE
+GAME SPECIFICATION AND ABOUT THIS GAME
+
+ABOUT THIS GAME
+
+Wrong Mile is a free 3D open-world driving, racing, and drifting browser game built for instant play on desktop and mobile with no downloads required. Set across a sprawling coastal city and surrounding wilderness, Wrong Mile lets you jump straight behind the wheel of four distinct vehicles and explore everything from skyscraper-lined downtown avenues and waterfront promenades to technical race circuits, drift parks, mountain passes, desert stretches, and forest roads.
+
+Whether you want to chase fast lap times on dedicated grand-prix and street circuits, chain high-scoring drifts through tight hairpins, launch off stunt ramps, or cruise freely at day or night with working headlights, Wrong Mile adapts to your driving style. Open the built-in Tuning Garage at any time to swap paint finishes, switch drivetrains between Stock, RWD, AWD, and FWD, and fine-tune handling with interactive sliders.
+
+You can also drive solo or play online with friends in the same shared open world. Create a team or join with a 5-character team code or shareable invite link to see, hear, and bump into teammates in real time, and warp straight next to a friend whenever you want to regroup.
+
+
+GAME SPECIFICATIONS
+
+TITLE
+Wrong Mile
+
+GENRE
+3D Open-World Driving, Racing, and Drifting
+
+PLATFORM AND ENGINE
+- Web Browser (Desktop and Mobile)
+- HTML5 / WebGL 3D rendering
+- Self-contained single-file delivery with compressed embedded assets
+- Responsive interface with full support for keyboard, on-screen mobile touch controls, and gamepad/controller (stick and triggers)
+
+PLAYABLE VEHICLES (4 CARS)
+- Trailmaster 4x4 (Pickup truck)
+- Bavaro V3 Sport (Sport sedan/coupe)
+- Regent Sovereign (Luxury/executive saloon)
+- Veloce 48 (Supercar / sports car)
+
+VEHICLE CUSTOMIZATION AND TUNING GARAGE (KEY: K)
+- 6 Paint Colors: Silver/Grey (#cfcfcb), Forest Green (#1f4d22), Crimson Red (#a01818), Gold/Sand (#c9a15a), Royal Blue (#1f4f9a), Jet/Matte Black (#202020)
+- Drivetrain Modes: Stock, Rear-Wheel Drive (RWD), All-Wheel Drive (AWD), Front-Wheel Drive (FWD)
+- Tuning Sliders: Interactive handling and performance tuning with a one-click Reset to Stock option
+
+OPEN-WORLD MAP AND TELEPORT LOCATIONS (11 LOCATIONS)
+Accessible via the quick-jump HUD menu and number keys 1 through 9:
+- Downtown: Skyscraper skyline and harbour avenues
+- Highway: High-speed open stretch
+- North Beach / Bayside Promenade: Waterfront promenade featuring a Ferris wheel
+- Hairpin: Hillside hairpin road
+- Stunts: Stunt lot with ramps
+- Rowan GP: 4.6 km grand-prix circuit with paddock and gravel traps
+- Street GP: 5.1 km harbour street circuit
+- Drift: Dedicated drift park with live drift scoring HUD
+- Desert: Open desert driving zone
+- Mountain Pass: Elevated winding mountain roads
+- Forest Road: Tree-lined woodland driving route
+
+ONLINE MULTIPLAYER
+- Free team-based online multiplayer in the shared open world
+- Create a team or join via a 5-character team code or shareable invite link
+- Real-time teammate visibility, audio, and vehicle collisions
+- Instant teleport to a teammate (Key: G) and toggleable Team HUD (Key: T)
+
+HUD, TELEMETRY, AND VISUAL SYSTEMS
+- Live Speedometer (KM/H), Gear Indicator, and RPM Bar
+- Surface Type Indicator (such as Tarmac)
+- Active Vehicle, Camera Mode, and FPS Counter display
+- Minimap, Lap Timer HUD, and Drift Scoring HUD
+- Day and Night cycle toggle (Key: N) with working Headlights (Key: L)
+- Configurable Graphics Quality toggle and Audio Mute (Key: M)
+
+CONTROLS
+- Drive: W / S / A / D or Arrow keys (also supports Mobile Touch controls and Gamepad stick + triggers)
+- Handbrake / Drift: Space
+- Switch Vehicle: V / Shift+V (or on-screen vehicle selector)
+- Camera Toggle (Chase / Free Orbit): C
+- Open Tuning Garage: K
+- Day / Night Toggle: N
+- Headlights: L
+- Horn: H
+- Mute Audio: M
+- Pause: P
+- Right Flipped Car: F (or auto-right when driving)
+- Respawn Upright: R
+- Quick Teleport: Number keys 1-9 or teleport HUD buttons
+- Jump to Teammate (Multiplayer): G
+- Toggle Team HUD (Multiplayer): T
+
+ATTRIBUTION AND LICENSING
+Uses modified CC BY 4.0 3D models and textures as credited in the game source file.
